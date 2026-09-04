@@ -1,0 +1,45 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Rust ----
+target/
+
+# ---- C / C++ / CMake ----
+# Compiled binaries
+14_directory_and_file_bruteforcer/dirb
+*.o
+*.obj
+*.exe
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# ---- Databases / runtime state ----
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- Large / generated data ----
+# rockyou.txt is 134MB (exceeds GitHub's 100MB limit); download separately
+rockyou.txt
+11_canary_token_generator/canary/canary
+canary.json
+
+# ---- Editor / OS ----
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

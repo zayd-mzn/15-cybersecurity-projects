@@ -1,0 +1,15 @@
+[package]
+name = "hash_cracker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# hex — converts raw bytes (the output of a hash function) into a human-readable
+# hexadecimal string so we can compare it to the user-supplied target hash.
+hex = "0.4.3"
+
+# The four hash-algorithm crates. They all implement the `Digest` trait from the
+# `digest` crate, so we can call the same `.update()` / `.finalize()` API on each.
+md-5   = "0.10"
+sha1   = "0.10"
+sha2   = "0.10"
