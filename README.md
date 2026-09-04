@@ -27,8 +27,8 @@ By Project 30: a real portfolio of tools I built myself.
 | 10 | Secrets Scanner | ✅ Done |
 | 11 | Canary Token Generator | ✅ Done |
 | 12 | Mini SIEM | ✅ Done |
-| 13 | HTTP Security Header Scanner | ⬜ |
-| 14 | TBD | ⬜ |
+| 13 | HTTP Security Header Scanner | ✅ Done |
+| 14 | Directory and File Bruteforcer | ✅ Done |
 | 15 | TBD | ⬜ |
 | 16 | TBD | ⬜ |
 | 17 | TBD | ⬜ |
@@ -51,7 +51,6 @@ By Project 30: a real portfolio of tools I built myself.
 - Build everything from scratch
 - Research first, AI only when stuck
 - Understand what I'm building, not just make it work
-- Commit daily
 - Document what I learned
 
 ## Tech Stack
@@ -61,4 +60,5 @@ By Project 30: a real portfolio of tools I built myself.
 - Go
 - Bash
 - Command line
+- C++
 - More tools as the challenge progresses
